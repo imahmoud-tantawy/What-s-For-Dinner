@@ -1,0 +1,435 @@
+*{
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    margin: 0;
+}
+body{
+    background-color: #FFF8EC;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.bg-orange{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    text-align: center;
+    background-image: linear-gradient(#FF5A00, #FE4129);
+}
+nav{
+    border-bottom: 2px solid #EFE8DA;
+}
+.bg-orange i{
+margin-top: 25px;
+}
+.content-1 {
+    margin-left: 10px;
+}
+.content-1 h1{
+    margin: auto;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+}
+.content-1 p{
+     font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #6A7282;
+}
+.img img{
+  width: 30px;
+    height: 30px;
+    border-radius: 50%;   
+    border: 2px solid #FFBD74;
+}
+.navbar-collapse{
+    margin-left: 700px;
+}
+li{
+    margin-left: 15px;
+}
+li a i {
+    transition: 0.3s;    
+}  
+
+li a:hover i {
+    color:#F54A00 !important;   
+}
+
+section {
+  margin-top: 20px;
+  margin-bottom: 50px;
+  border-radius: 24px;
+  width: 1232px;
+  height: 750px;
+  background-color:#FFFFFF;
+  overflow: hidden; 
+}
+section img {
+  width: 100%;                 
+  height: 100%;                
+  object-fit: cover;            
+  border-radius: 24px 0 0 24px; 
+  position: relative;              
+}
+.postion{
+    position: absolute;
+    background-color:#FFFFFF ;
+    width: 170px;
+    height: 40px;
+    border-radius: 50px;
+    padding: 8px 16px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+.postion .one{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
+.postion .two{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #6A7282;
+}
+.postion-2{
+    position: absolute;
+    background-color:#FFFFFF ;
+    width: 432px;
+    height: 113px;
+    border-radius: 50px;
+    padding: 8px 16px;
+    text-align: center;
+     margin-top: 600px;
+}
+.postion-2 .one{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #6A7282; 
+}
+.postion-2 .two{
+   font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;  
+}
+.postion-2 p{
+    margin: auto;
+}
+.first{
+    margin-top: 20px;
+}
+.content-2 h3{
+     font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+}
+.content-2 p{
+ font-size: 18px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #4A5565;   
+}
+.span-1{
+    background-color: #DBFCE7;
+    color: #008236;
+     font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+.span-2{
+    background-color: #DBEAFE;
+    color:#1447E6 ;
+     font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+   padding: 4px 12px;
+    border-radius: 20px;
+}
+.bg-oran{
+    background-color: #FFEDD4;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    margin-left: 10px;
+}
+.bg-oran:hover{
+    background-color: #FFD7A8;
+}
+.bg-oran i{
+    margin-top: 24px;
+    margin-left: 8px;
+}
+.content-3{
+    margin-top: 35px;
+}
+
+.ingredients{
+    margin-left: 100px;
+       background-color: #FFF9EC;
+    width: 647.85px;
+    height: 340px;
+    border-radius: 16px;
+    margin-top: 50px;
+     overflow-y: auto;   
+  overflow-x: hidden;
+   scrollbar-color: #FFDBD2 #f1f1f1;
+}
+.ingredients p{
+     font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #364153;
+}
+.bg-3{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #FF6900;
+    color: white;
+    text-align: center;
+    margin-right: 10px;
+     font-size: 16px;
+    font-weight: 700;
+    line-height: 16px;
+}
+
+.ingredients ul{
+padding: 10px;
+}
+.ingredients li{
+    display: flex;
+}
+.btn-one{
+    width: 210px;
+    height: 48px;
+    border-radius: 12px;
+    background-image: linear-gradient(to right, #FF6700,#FA2D35);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: white;
+    margin-left: 20px;
+    margin-top: 20px;
+    border: 0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+.btn-one:hover{
+     transform: scale(1.1); 
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+.instructions{
+     margin-left: 100px;
+    height: 340px;
+    margin-top: 50px;
+     overflow-y: auto;   
+  overflow-x: hidden;
+   scrollbar-color: #FFDBD2 #f1f1f1;
+}
+.instructions p{
+     font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #364153;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.three{
+    width: 48px;
+    height: 48px;
+    border-radius: 16px;
+    background-color: #FF6900;
+    text-align: center;
+    color: white;
+}
+.three span{
+     font-size: 20px;
+    font-weight: 700;
+    line-height: 27px;
+}
+.bg-4{
+    background-color: #F9FAFB;
+    border-radius: 20px;
+}
+.nutrition{
+    margin-bottom: 170px;
+}
+.size-1{
+      width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background-color: #FFEDD4;
+    text-align: center;
+}
+.four{
+     font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #364153;
+    margin-left: 10px;
+}
+.five{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+}
+.size-1 i{
+    margin-top: 10px;
+}
+.parent{
+    width:640px;
+    height: 64px;
+    border-radius: 12px;
+    background-color: #FFB900;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.child{
+    width: 99%;
+    height: 100%;
+    background-color: #FFFBEB;
+    margin-left: 6px;
+        border-radius: 12px;
+}
+.content{
+    margin-left: 20px;
+    padding: 15px;
+}
+.chef{
+    margin-bottom: 50px;
+}
+
+
+
+@media (max-width: 1240px) {
+    section {
+        width: 95% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    
+    .navbar-collapse {
+        margin-left: 0 !important;
+    }
+    .navbar-nav {
+        margin-left: auto !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .col-4, .col-8 {
+        width: 100% !important;
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
+    }
+    
+    section {
+        height: auto !important;
+        border-radius: 16px !important;
+        margin-top: 10px !important;
+        margin-bottom: 30px !important;
+    }
+    
+    .col-4 {
+        height: 380px !important;
+    }
+    
+    section img {
+        border-radius: 16px 16px 0 0 !important;
+    }
+    
+    .postion {
+        margin-top: 15px !important;
+        margin-left: 15px !important;
+    }
+    
+    .postion-2 {
+        margin-top: 240px !important;
+        width: calc(100% - 30px) !important;
+        max-width: 432px !important;
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+        border-radius: 24px !important;
+    }
+    
+    .col-8 {
+        padding: 24px 20px !important;
+    }
+    
+    .first {
+        justify-content: space-between !important;
+    }
+    
+    .ingredients, .instructions {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        width: 100% !important;
+        max-width: 600px !important;
+        height: auto !important; 
+        overflow: visible !important;
+        margin-top: 30px !important;
+    }
+    
+    .parent {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        width: 100% !important;
+        max-width: 600px !important;
+        height: auto !important;
+        min-height: 64px !important;
+        display: flex !important;
+    }
+    .child {
+        flex: 1 !important;
+    }
+    
+    .btn-one {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        display: block !important;
+    }
+    
+    .navbar-collapse {
+        text-align: center !important;
+    }
+    .navbar-nav {
+        flex-direction: row !important;
+        justify-content: center !important;
+        gap: 15px !important;
+        margin-top: 15px !important;
+    }
+    li {
+        margin-left: 0 !important;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .nutrition .col-5 {
+        width: 95% !important;
+        flex: 0 0 95% !important;
+        max-width: 95% !important;
+        margin: 8px auto !important;
+    }
+    .nutrition {
+        margin-bottom: 50px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .col-4 {
+        height: 320px !important;
+    }
+    .postion-2 {
+        margin-top: 190px !important;
+        padding: 8px 10px !important;
+        height: auto !important;
+    }
+    .postion-2 .one {
+        font-size: 11px !important;
+    }
+    .postion-2 .two {
+        font-size: 13px !important;
+    }
+}
